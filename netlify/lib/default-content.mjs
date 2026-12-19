@@ -10,7 +10,7 @@ export default {
   "phone": "+27 73 019 4559",
   "wa": "27730194559",
   "email": "tumzabonny@gmail.com",
-  "address": "Free State",
+  "address": "Winburg, Free State",
   "about": "Tumza Bonny (Pty) Ltd is a B-BBEE Level 1 company registered with CIPC in 2019. We take part in property development and construction, supply government and private clients with hardware, stationery and consumables, and deliver plumbing, painting, roofing and maintenance services to schools, clinics, correctional services, municipalities and resorts. Our vision is to become a competitive, capable company generating sustainable income and jobs.",
   "equip": "Carmix 3500TC self-loading concrete mixer: 3.5 m³ per batch, 4x4 off-road, 600 L loading shovel and electronic weighing for consistent on-site concrete anywhere in the Free State.",
   "areas": "Free State, Winburg,Makeleketla, Bloemfontein, Brandfort, Theunissen, Ventersburg, Welkom, Kroonstad, Sasolburg, Frankfort, Bethlehem and the Lejweleputswa and Fezile Dabi districts",
